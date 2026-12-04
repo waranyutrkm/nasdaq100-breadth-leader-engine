@@ -1,25 +1,25 @@
 {
   "metadata": {
     "last_updated_date": "2026-12-03",
-    "generated_at_utc": "2026-12-03T21:07:54.666531+00:00",
-    "total_constituents": 99
+    "generated_at_utc": "2026-12-04T10:45:48.295796+00:00",
+    "total_constituents": 98
   },
   "market_macro": {
     "qqq_close": 672.16,
     "qqq_ema100": 693.82,
     "qqq_ema200": 679.47,
     "qqq_trend_ok": false,
-    "bil_close": 91.4,
+    "bil_close": 91.41,
     "regime": "CASH_GUARD",
     "regime_title": "CASH GUARD",
     "regime_desc": "ตลาดมีสัญญาณเตือนหรือหลุดเทรนด์ ปรับพอร์ตถือ BIL (T-Bills) 100% ป้องกันเงินต้น"
   },
   "breadth": {
-    "breadth_ema50_pct": 57.6,
-    "breadth_ema100_pct": 53.5,
-    "breadth_ema200_pct": 53.5,
-    "positive_ret21_pct": 58.6,
-    "positive_ret63_pct": 51.5
+    "breadth_ema50_pct": 58.2,
+    "breadth_ema100_pct": 54.1,
+    "breadth_ema200_pct": 54.1,
+    "positive_ret21_pct": 59.2,
+    "positive_ret63_pct": 52.0
   },
   "strategies": {
     "core_satellite": {
@@ -50,7 +50,7 @@
           {
             "ticker": "BIL",
             "name": "SPDR 1-3 Month T-Bill (Cash Reserve)",
-            "price": 91.4,
+            "price": 91.41,
             "weight": 0.5,
             "reason": "พักเงินสดในตั๋วเงินคลังสหรัฐฯ รับผลตอบแทนดอกเบี้ยระยะสั้น",
             "badge": "[CASH YIELD]"
@@ -140,7 +140,7 @@
           {
             "ticker": "BIL",
             "name": "SPDR 1-3 Month T-Bill (Cash Reserve)",
-            "price": 91.4,
+            "price": 91.41,
             "weight": 1.0,
             "reason": "พักเงินสดในตั๋วเงินคลังสหรัฐฯ รับผลตอบแทนดอกเบี้ยระยะสั้น",
             "badge": "[CASH YIELD]"
@@ -224,7 +224,7 @@
           {
             "ticker": "BIL",
             "name": "SPDR 1-3 Month T-Bill (Cash Reserve)",
-            "price": 91.4,
+            "price": 91.41,
             "weight": 1.0,
             "reason": "พักเงินสดในตั๋วเงินคลังสหรัฐฯ รับผลตอบแทนดอกเบี้ยระยะสั้น",
             "badge": "[CASH YIELD]"
@@ -381,7 +381,7 @@
       "ticker": "IDXX",
       "name": "IDEXX Laboratories Inc.",
       "sector": "Healthcare",
-      "price": 712.04,
+      "price": 712.05,
       "momentum_score": 31.18,
       "ret30": 28.65,
       "ret60": 38.22,
@@ -902,13 +902,13 @@
       "name": "Linde plc",
       "sector": "Basic Materials",
       "price": 528.14,
-      "momentum_score": 6.95,
-      "ret30": 5.51,
-      "ret60": 13.18,
-      "ret120": 1.21,
-      "vol63": 16.98,
-      "ema12": 522.57,
-      "ema26": 517.06,
+      "momentum_score": 7.28,
+      "ret30": 5.83,
+      "ret60": 13.52,
+      "ret120": 1.52,
+      "vol63": 17.05,
+      "ema12": 521.23,
+      "ema26": 515.6,
       "trend_gate": true,
       "passes_all": true,
       "above_ema50": true,
@@ -1658,6 +1658,26 @@
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
     },
     {
+      "ticker": "QCOM",
+      "name": "Qualcomm Inc.",
+      "sector": "Semiconductors",
+      "price": 169.03,
+      "momentum_score": -7.2,
+      "ret30": -4.49,
+      "ret60": -3.65,
+      "ret120": -19.28,
+      "vol63": 59.92,
+      "ema12": 167.69,
+      "ema26": 168.75,
+      "trend_gate": false,
+      "passes_all": false,
+      "above_ema50": false,
+      "rank": 69,
+      "signal": "AVOID",
+      "signal_badge": "[TREND FAIL]",
+      "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
+    },
+    {
       "ticker": "ADI",
       "name": "Analog Devices Inc.",
       "sector": "Semiconductors",
@@ -1669,26 +1689,6 @@
       "vol63": 64.99,
       "ema12": 361.63,
       "ema26": 373.49,
-      "trend_gate": false,
-      "passes_all": false,
-      "above_ema50": false,
-      "rank": 69,
-      "signal": "AVOID",
-      "signal_badge": "[TREND FAIL]",
-      "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
-    },
-    {
-      "ticker": "QCOM",
-      "name": "Qualcomm Inc.",
-      "sector": "Semiconductors",
-      "price": 169.03,
-      "momentum_score": -7.71,
-      "ret30": -5.02,
-      "ret60": -4.18,
-      "ret120": -19.73,
-      "vol63": 59.86,
-      "ema12": 168.48,
-      "ema26": 169.62,
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
@@ -1818,26 +1818,6 @@
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
     },
     {
-      "ticker": "TEAM",
-      "name": "Atlassian Corporation",
-      "sector": "Technology",
-      "price": 142.33,
-      "momentum_score": -12.26,
-      "ret30": -36.88,
-      "ret60": -19.92,
-      "ret120": 60.79,
-      "vol63": 57.87,
-      "ema12": 145.88,
-      "ema26": 157.13,
-      "trend_gate": false,
-      "passes_all": false,
-      "above_ema50": false,
-      "rank": 77,
-      "signal": "AVOID",
-      "signal_badge": "[TREND FAIL]",
-      "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
-    },
-    {
       "ticker": "INTU",
       "name": "Intuit Inc.",
       "sector": "Technology",
@@ -1852,7 +1832,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 78,
+      "rank": 77,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -1872,7 +1852,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 79,
+      "rank": 78,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -1892,7 +1872,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 80,
+      "rank": 79,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -1901,18 +1881,18 @@
       "ticker": "MCHP",
       "name": "Microchip Technology Inc.",
       "sector": "Semiconductors",
-      "price": 66.83,
-      "momentum_score": -14.4,
+      "price": 66.84,
+      "momentum_score": -14.39,
       "ret30": -12.65,
-      "ret60": -7.7,
-      "ret120": -28.82,
-      "vol63": 63.55,
+      "ret60": -7.69,
+      "ret120": -28.81,
+      "vol63": 63.56,
       "ema12": 61.98,
       "ema26": 64.0,
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 81,
+      "rank": 80,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -1932,7 +1912,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 82,
+      "rank": 81,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -1952,7 +1932,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 83,
+      "rank": 82,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -1972,7 +1952,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 84,
+      "rank": 83,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -1992,7 +1972,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 85,
+      "rank": 84,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -2012,7 +1992,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 86,
+      "rank": 85,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -2032,7 +2012,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 87,
+      "rank": 86,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -2052,7 +2032,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 88,
+      "rank": 87,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -2072,7 +2052,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 89,
+      "rank": 88,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -2092,7 +2072,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 90,
+      "rank": 89,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -2112,7 +2092,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 91,
+      "rank": 90,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -2132,7 +2112,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 92,
+      "rank": 91,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -2152,7 +2132,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 93,
+      "rank": 92,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -2172,7 +2152,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 94,
+      "rank": 93,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -2192,7 +2172,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 95,
+      "rank": 94,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -2212,7 +2192,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 96,
+      "rank": 95,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -2232,7 +2212,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 97,
+      "rank": 96,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -2252,7 +2232,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 98,
+      "rank": 97,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
@@ -2272,7 +2252,7 @@
       "trend_gate": false,
       "passes_all": false,
       "above_ema50": false,
-      "rank": 99,
+      "rank": 98,
       "signal": "AVOID",
       "signal_badge": "[TREND FAIL]",
       "action_reason": "ไม่ผ่านเกณฑ์ Single-Asset Gate (ราคาต่ำกว่า EMA26 หรือโมเมนตัมติดลบ)"
